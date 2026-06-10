@@ -1,0 +1,4 @@
+mitmproxy>=10.0.0
+requests>=2.31.0
+m3u8>=4.0.0
+pycryptodome>=3.19.0
